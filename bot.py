@@ -10906,7 +10906,7 @@ def on_text(m: types.Message) -> None:
 
     # BOTMGR_FIRST_ON_TEXT
     if flow == "await_botmgr_uid":
-        print(f"[botmgr] got id text from {uid}: {(text or "")[:40]}", flush=True)
+        print(f"[botmgr] got id text from {uid}: {(text or '')[:40]}", flush=True)
         raw = (text or "").strip()
         if raw.lower() in ("/cancel", "cancel"):
             USER_STATES.pop(uid, None)
